@@ -1,0 +1,7 @@
+channels:
+  - defaults
+dependencies:
+  - maturin=1.9.4=py313h1c792f7_0
+  - numpy=2.3.5=py313h08c6c3d_0 
+  - pytest=8.4.2=py313h06a4308_0
+  - python=3.13.9=h7e8bc2b_100_cp313
