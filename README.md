@@ -13,12 +13,12 @@ Compile the library in release mode by running the following command in the root
 maturin develop --release
 ```
 
-This should add the library <code>mat_times_transpose_v1</code> with a single function <code>mat_times_trans</code> to the environment . Examples of usage are located in the script <code>test_lib.py</code> .
+This should add the library <code>mat_times_transpose_v1</code> with a single function <code>mat_times_trans</code> to the environment. Examples of usage are located in the script <code>test_lib.py</code> .
 
 <b>Limitation</b>
 
-This version does not scale well to large matrices. A test showed that it can be slower than the transposition-multiplication in numpy.
+This version does not scale well to large matrices. A test showed that it can become slower than the numpy baseline for a large input.
 
-All suggestions and questions should be adressed to its author Alexandre Aksenov:
+All <b>suggestions</b> should be adressed to its author Alexandre Aksenov:
 * GitHub: Alexandre-aksenov
 * Email: alexander1aksenov@gmail.com
